@@ -1,0 +1,92 @@
+.card {
+	padding: 30px;
+	border-radius: 20px;
+	background-color: white;
+	width: 360px;
+	display: flex;
+	flex-direction: column;
+	gap: 50px;
+}
+
+.card img {
+	height: 40px;
+	width: 40px;
+	border: .5px solid lightgrey;
+	border-radius: 50%;
+}
+
+.saveBtn {
+	background-color: white;
+	border: 1px solid grey;
+	border-radius: 6px;
+	color: grey;
+	padding: 4px 6px;
+	display: flex;
+	align-items: center;
+	gap: 5px;
+}
+
+.cardTop {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+}
+
+.cardCompanyName {
+	display: flex;
+	align-items: baseline;
+	gap: 10px;
+}
+
+.card-company-name p {
+	font-size: small;
+	color: grey;
+}
+
+.designation {
+	margin-top: 3px;
+}
+
+.designation h2 {
+	font-size: 24px;
+}
+
+.attributes {
+	margin-top: 10px;
+	display: flex;
+	gap: 10px;
+}
+
+.attributeWrapper {
+	padding: 6px 8px;
+	font-size: small;
+	background-color: lightgrey;
+	border-radius: 4px;
+	font-weight: 500;
+}
+
+.cardBottom {
+	margin-top: 50px;
+	border-top: 1px solid lightgrey;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 15px 0px;
+}
+
+.amountWrapper h4 {
+	font-size: 22px;
+}
+
+.amountWrapper p {
+	color: grey;
+	font-size: small;
+}
+
+.applyBtnWrapper button {
+	background-color: #000;
+	border: 1px solid #000;
+	color: white;
+	border-radius: 10px;
+	padding: 10px 25px;
+}
